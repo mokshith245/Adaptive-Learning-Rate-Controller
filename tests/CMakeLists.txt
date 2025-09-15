@@ -1,0 +1,15 @@
+add_executable(test_pid_controller test_pid_controller.cpp)
+target_link_libraries(test_pid_controller PRIVATE alrc_lib)
+add_test(NAME test_pid_controller COMMAND test_pid_controller)
+
+add_executable(test_neural_network test_neural_network.cpp)
+target_link_libraries(test_neural_network PRIVATE alrc_lib)
+add_test(NAME test_neural_network COMMAND test_neural_network)
+
+add_executable(test_aes_crypto test_aes_crypto.cpp)
+target_link_libraries(test_aes_crypto PRIVATE alrc_lib)
+add_test(NAME test_aes_crypto COMMAND test_aes_crypto)
+
+add_executable(test_sensor_hub test_sensor_hub.cpp)
+target_link_libraries(test_sensor_hub PRIVATE alrc_lib)
+add_test(NAME test_sensor_hub COMMAND test_sensor_hub)
